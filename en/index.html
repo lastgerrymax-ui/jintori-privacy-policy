@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>JINTORI Privacy Policy</title><link rel="stylesheet" href="../site.css"></head><body><main><nav aria-label="Language"><a href="../index.html" lang="ja" hreflang="ja">日本語</a><a href="index.html" lang="en" hreflang="en">English</a></nav><p class="metadata">Last updated: 2026-11-01 · GerryMax Studio</p><h1>JINTORI Privacy Policy</h1>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>JINTORI Privacy Policy</title><link rel="stylesheet" href="../site.css"></head><body><main><nav aria-label="Language"><a href="../index.html" lang="ja" hreflang="ja">日本語</a><a href="index.html" lang="en" hreflang="en">English</a></nav><p class="metadata">Last updated: 2026-12-03 · GerryMax Studio</p><h1>JINTORI Privacy Policy</h1>
 <p>GerryMax Studio (the “Developer”) explains how information is handled in the Android app JINTORI below.</p>
 <h2>1. Accounts and display names</h2>
 <p>The app does not provide account registration, Google account sign-in, or Google Play Games integration. A username is an optional display name stored on your device. Its default is Guest. It is not a registration of your legal name, email address, or verified identity.</p>
@@ -7,19 +7,23 @@
 <p>The app stores the following information locally to save and resume games, maintain progression, display statistics, remember settings, and manage My Stages:</p>
 <ul>
 <li>Campaign progress, clear records, unlocks, medals, match results, and play time.</li>
-<li>Boards, troop counts, inventory, turns, match settings, and undo history.</li>
-<li>Language, sound, game preferences, and records of explanations already viewed.</li>
+<li>Boards, troop counts, inventory, turns, match settings, and records for reviewing battles.</li>
+<li>Language, sound, game preferences, and records of explanations already viewed. Ad-supported builds also retain ad timing and advertising privacy choices.</li>
 <li>Your display name, stage names, creator names, save dates, favorites, and imported stage data.</li>
 <li>Identifiers used to distinguish matches and saved entries locally.</li>
 </ul>
-<p>This information uses local device storage. The app does not automatically send it to the Developer’s servers or provide cloud synchronization operated by the Developer. CPU decisions and game calculations also run on the device.</p>
+<p>This information uses local device storage. The app does not automatically send it to the Developer’s servers or provide cloud synchronization operated by the Developer. CPU decisions, game calculations, and processing for Undo also run on the device.</p>
 <h2>3. Advertising, purchases, and automatic reporting</h2>
-<p>The app has no advertising, in-app purchasing, third-party behavioral analytics, or automatic crash-report upload features. It also has no features for obtaining advertising identifiers, location, contacts, call history, or microphone recordings.</p>
+<p>Whether ads are enabled depends on the distributed version and its configuration. Ad-supported builds use Google AdMob (Google Mobile Ads SDK) and Google&#39;s User Messaging Platform (UMP) SDK to manage privacy choices. Validation builds may use test ads.</p>
+<p>For ad delivery, measurement, analytics and fraud prevention, the advertising SDK may send Google IP addresses, interactions such as ad views and taps, diagnostic information, and device or other identifiers. An approximate region may be inferred from the IP address. The Advertising ID permission is excluded from the manifest; this does not disable all other SDK processing or differences between OS versions. Using test ads does not mean there is no external communication or data processing.</p>
+<p>Ad-supported builds use the UMP SDK to check consent information and show Google&#39;s consent form when required. If Google determines that privacy options must be available again, you can revisit them using &quot;Ad privacy settings&quot; in the app&#39;s settings. See <a href="https://policies.google.com/privacy" rel="noreferrer">Google&#39;s Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noreferrer">How Google uses information from partner sites and apps</a>.</p>
+<p>The Developer does not pass usernames, battle records, board contents or camera frames to the advertising SDK. The app does not include in-app purchases, a separate behavioral analytics SDK, or a separate crash-reporting SDK. It does not provide features to obtain contacts, call history, microphone recordings or GPS location.</p>
 <p>Services credited for development assistance or music production do not indicate that the app sends gameplay information to those services.</p>
-<h2>4. Camera, images, and files</h2>
+<h2>4. Camera, images, files, and music playback</h2>
 <p>The camera is used when you choose QR scanning and grant permission. Camera frames are processed on the device to decode QR codes. The app does not send them to the Developer or automatically save them as video. QR camera scanning does not capture audio.</p>
 <p>For image import, the app processes an image you select on your device. When you choose image saving or sharing, the app creates a QR image in device storage or temporary storage. Camera or storage permission may be requested depending on your device and OS.</p>
 <p>You can change camera permission in OS settings. Other import methods, such as entering a password, remain available without camera permission.</p>
+<p>The music player uses bundled audio and may continue playing in the background or show playback controls in a notification. This feature does not capture microphone audio.</p>
 <h2>5. Stage sharing and the clipboard</h2>
 <p>When you choose to share a stage, its initial board, match settings, stage name, creator name, and related stage information are included in a password or QR image. The creator name may use your display name at the time of saving. Changing your username later does not automatically change names already saved or shared.</p>
 <p>Copying writes the selected stage password to the clipboard. Sharing passes data to the OS share feature or an app you choose. The app does not automatically upload stages to a sharing server operated by the Developer.</p>
@@ -31,8 +35,10 @@
 <h2>7. Retention and deletion</h2>
 <p>Progress, statistics, preferences, and saved stages are kept on the device for the app’s save features. You can delete individual My Stages entries in the app. You can remove local app storage using an option such as “Clear storage” in Android app settings; names vary by device and OS.</p>
 <p>Temporary sharing images are created in a cache directory and are subject to app cleanup and OS management. Images you saved, data already sent to recipients, and copies in device backups may remain after a stage is deleted in the app. Manage them through the relevant storage location, app, or OS.</p>
-<p>The Developer does not provide cloud synchronization or Google Play Games cloud saves. OS backup and restoration behavior depends on device and OS settings. The app does not guarantee backup coverage or restoration.</p>
+<p>The Android app prepares a file containing progress, achievements, settings, saved battles and stages for standard Android backup. Depending on device and OS settings, a backup service such as Google may store this file. Scheduling and restoration depend on OS and service conditions; the latest changes are not guaranteed to be saved. This is not a transfer to the Developer’s servers, Google Play Games cloud saves, or real-time synchronization between devices.</p>
+<p>The current app does not provide manual full-game backup-file export or import. Shared My Stages passwords and QR codes are not full-game backups.</p>
 <p>The Developer cannot remotely view, restore, or delete data that exists only on your device. There is no app account and therefore no account cancellation process.</p>
+<p>For retention, deletion, and privacy choices concerning information sent to advertising services, see Google&#39;s policies linked above. Deleting local game data does not necessarily delete information already held by an external service.</p>
 <h2>8. Information protection</h2>
 <p>Imported passwords and QR data are checked for length, integrity, board structure, and settings. Entered names are treated as text, not executable code. These checks do not guarantee encryption or a creator’s verified identity.</p>
 <p>Please also protect your device, use appropriate screen-lock settings, and choose sharing destinations carefully. The app has no mechanism for selling personal information it handles.</p>
